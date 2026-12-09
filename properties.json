@@ -1,5 +1,5 @@
 {
-  "ameliaUrl": "https://eyefinitychat.uat.amelia.com/Amelia/ui/eyefinityChatDev/chat?domainCode=eyefinitychatuat",
-  "chatUrl": "https://eyefinitychat.uat.amelia.com/Amelia/ui/eyefinityChatDev/chat?domainCode=eyefinitychatuat",
+  "ameliaUrl": "https://eyefinity2.dev.amelia.com/Amelia/ui/eyefinity_encompass_dev/chat?domain=eyefinityencompassdev",
+  "chatUrl": "https://eyefinity2.dev.amelia.com/Amelia/ui/eyefinity_encompass_dev/chat?domain=eyefinityencompassdev",
   "clientUrl": "https://www.eyefinity.com/"
 }
